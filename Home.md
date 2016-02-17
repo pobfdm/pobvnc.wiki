@@ -20,8 +20,9 @@ and then send me the patch. Your name will soon be added between the authors.
 ## Translators
 
 Inside the folder "source" is the "mo" folder. In there you will find the files for translation.
-You can edit the translation files following the style of the file "source/mo/it/pobvnc.po" and then send me them. Your name will soon be added between the traslators.
+You can edit the translation files following the style of the file "source/mo/it/pobvnc.po" and then send me them. 
 You can also correct any spelling problems of this wiki.
+Your name will soon be added between the traslators.
 
 ## Artists
 Have you any suggestions?
