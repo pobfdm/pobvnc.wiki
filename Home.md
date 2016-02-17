@@ -1,7 +1,9 @@
 # Welcome !
 ![](https://raw.githubusercontent.com/pobfdm/pobvnc/master/source/lifesaver.png)
-Welcome to the official wiki page of "Pobvnc". Whether you're a developer, a translator or an artist you can be useful ...
-
+Welcome to the official wiki page of "Pobvnc". 
+Pobvnc is an application that enables you to help other people behind a firewall.
+Made to reach those who need help and you'll be taking control of your PC.
+Whether you're a developer, a translator or an artist you can be useful ...
 ***
 
 ## Developers
@@ -18,7 +20,8 @@ and then send me the patch. Your name will soon be added between the authors.
 ## Translators
 
 Inside the folder "source" is the "mo" folder. In there you will find the files for translation.
-You can edit the translation files following the style of the file "source/mo/it/pobvnc.po" and then send me it. Your name will soon be added between the traslators.
+You can edit the translation files following the style of the file "source/mo/it/pobvnc.po" and then send me them. Your name will soon be added between the traslators.
+You can also correct any spelling problems of this wiki.
 
 ## Artists
 Have you any suggestions?
